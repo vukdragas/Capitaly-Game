@@ -1,0 +1,30 @@
+5
+property
+service 2000
+property
+lucky 500
+property
+3
+Alice greedy
+Bob careful
+Charlie tactical
+3
+4
+2
+1
+6
+5
+3
+4
+2
+1
+6
+5
+3
+4
+2
+1
+6
+5
+3
+4
